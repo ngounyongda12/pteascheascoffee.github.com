@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1 style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Pteas Chas Coffee</h1>
+    </header>
+
+    <main>
+        <section class="menu">
+            <h2>Menu</h2>
+            <div class="items">
+                <!-- Example item -->
+                <div class="item">
+                    <img src="Ice lette.jpg" alt="Ice latte">
+                    <h3>Ice latte</h3>
+                    <p>1.25$</p>
+                    <button onclick="addToCart('Ice latte', 1.25)">Order</button>
+                </div>
+
+                <div class="item">
+                    <img src="ice red.jpg" alt="Ice thai tea">
+                    <h3>Ice thai tea</h3>
+                    <p>1$</p>
+                    <button onclick="addToCart('Ice thai tea', 1)">Order</button>
+                </div>
+
+                <div class="item">
+                    <img src="Matcha lette.jpg" alt="Matcha Lette">
+                    <h3>Matcha Lette</h3>
+                    <p>1.25$</p>
+                    <button onclick="addToCart('Matcha Lette', 1.25)">Order</button>
+                </div>
+
+                <div class="item">
+                    <img src="ice americano.jpg" alt="Ice Americano">
+                    <h3>Ice Americano</h3>
+                    <p>1.25$</p>
+                    <button onclick="addToCart('Ice Americano', 1.25)">Order</button>
+                </div>
+
+                <div class="item">
+                    <img src="cappuccino.jpg" alt="Ice cappuccino">
+                    <h3>Ice cappuccino</h3>
+                    <p>1.25$</p>
+                    <button onclick="addToCart('Ice cappuccino',1.25 )">Order</button>
+                </div>
+
+                <div class="item">
+                    <img src="ice chocolate.jpg" alt="Ice chocolate">
+                    <h3>Ice chocolate</h3>
+                    <p>1.25$</p>
+                    <button onclick="addToCart('Ice chocolate', 1,25)">Order</button>
+                </div>
+
+                <div class="item">
+                    <img src="matcha stra.jpg" alt="Matcha strawberry">
+                    <h3>Matcha strawberry</h3>
+                    <p>1.50$</p>
+                    <button onclick="addToCart('Matcha strawberry', 1.50)">Order</button>
+                </div>
+
+                <div class="item">
+                    <img src="Strawberry.jpg" alt="Strawberry tea">
+                    <h3>Strawberry tea</h3>
+                    <p>1$</p>
+                    <button onclick="addToCart('Strawberry tea', 1)">Order</button>
+                </div>
+
+                <div class="item">
+                    <img src="Passion tea.jpg" alt="Passion tea">
+                    <h3>Passion tea</h3>
+                    <p>1$</p>
+                    <button onclick="addToCart('Passion tea', 1)">Order</button>
+                </div>
+
+                <div class="item">
+                    <img src="green tea.jpg" alt="Ice green tea">
+                    <h3>Ice green tea</h3>
+                    <p>1$</p>
+                    <button onclick="addToCart('Ice green tea', 1)">Order</button>
+                </div>
+                <div class="item">
+                    <img src="Strawberry smoothie.jpg" alt="Strawberry smoothie">
+                    <h3>Strawberry smoothie</h3>
+                    <p>1$</p>
+                    <button onclick="addToCart('Strawberry smoothie', 1)">Order</button>
+                </div>
+                <div class="item">
+                    <img src="coconut latte.jpg" alt="Coconut latte cream">
+                    <h3>Coconut latte cream</h3>
+                    <p>1.25$</p>
+                    <button onclick="addToCart('Coconut latte cream', 1.25)">Order</button>
+                </div>
+                <div class="item">
+                    <img src="Passion soda.jpg" alt="Passion soda">
+                    <h3>Passion soda</h3>
+                    <p>1$</p>
+                    <button onclick="addToCart('Passion soda', 1)">Order</button>
+                </div>
+                <div class="item">
+                    <img src="passion cream.jpg" alt="Passion cream">
+                    <h3>Passion cream</h3>
+                    <p>1.25$</p>
+                    <button onclick="addToCart('Passion cream', 1.25)">Order</button>
+                </div>
+                <div class="item">
+                    <img src="Strawberry Soda.jpg" alt="Strawberry Soda">
+                    <h3>Strawberry Soda</h3>
+                    <p>1$</p>
+                    <button onclick="addToCart('Strawberry Soda', 1)">Order</button>
+                </div>
+                <div class="item">
+                    <img src="cocount cream.jpg" alt="Coconut Chocolate cream">
+                    <h3>Coconut Chocolate cream</h3>
+                    <p>1.25$</p>
+                    <button onclick="addToCart('Coconut Chocolate cream', 1.25)">Order</button>
+                </div>
+                <div class="item">
+                    <img src="Kiwi soda.jpg" alt="kiwi soda">
+                    <h3>kiwi soda</h3>
+                    <p>1$</p>
+                    <button onclick="addToCart('Ice green tea', 1)">Order</button>
+                </div>
+                <div class="item">
+                    <img src="Blueberry soda.jpg" alt="Blueberry soda">
+                    <h3>Blueberry soda</h3>
+                    <p>1$</p>
+                    <button onclick="addToCart('Ice green tea', 1)">Order</button>
+                </div>
+                <div class="item">
+                    <img src="Matcha cream.jpg" alt="Matcha cream">
+                    <h3>Matcha cream</h3>
+                    <p>1.50$</p>
+                    <button onclick="addToCart('Matcha cream', 1.50)">Order</button>
+                </div>
+                <div class="item">
+                    <img src="Lychee soda.jpg" alt="Lychee soda">
+                    <h3>Lychee soda</h3>
+                    <p>1$</p>
+                    <button onclick="addToCart('Lychee soda', 1)">Order</button>
+                </div>
+                <div class="item">
+                    <img src="Double matcha.jpg" alt="Double matcha">
+                    <h3>Double matcha</h3>
+                    <p>1.50$</p>
+                    <button onclick="addToCart('Double matcha', 1.50)">Order</button>
+                </div>
+                <div class="item">
+                    <img src="Old house milk tea.jpg" alt="Old house milk tea">
+                    <h3>Old house milk tea</h3>
+                    <p>1$</p>
+                    <button onclick="addToCart('Old house milk tea', 1)">Order</button>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="cart">
+            <h2>Cart</h2>
+            <ul id="cart-items"></ul>
+            <p>Total: $<span id="total">0</span></p>
+            <button onclick="checkout()">Checkout</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
